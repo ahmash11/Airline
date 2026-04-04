@@ -31,3 +31,18 @@ The system is designed with a strong emphasis on **OOP architecture**, making it
 ```bash
 javac *.java
 java AirlineReservationSystem
+```
+
+## 🎯 Engineering Highlights
+- Separation of concerns between entities (Flight, Customer, Reservation)
+- CLI-driven interaction loop
+- Clean OOP structure for scalability
+
+## 🔮 Future Improvements
+- Add persistent storage (file/database)
+- GUI or web interface
+- Seat selection system
+- Payment simulation
+
+## 👤 Author
+Ahmed Al-Mashraie
